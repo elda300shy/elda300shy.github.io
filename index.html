@@ -91,6 +91,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 56px;color:var(--muted);f
         <li>Per-minute billing for devices, rooms and tables, with pause, move, merge and time limits</li>
         <li>Bookings with conflict checks and a "nearest booking" view</li>
         <li>Quick sales, stock, expenses, advances, staff roles and permissions</li>
+        <li>A signed-key subscription system with a free trial, warnings and a lock screen</li>
         <li>Reports with cash-in-drawer, payment methods, discounts and a live activity log</li>
       </ul></div>
     </div>
@@ -158,6 +159,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 56px;color:var(--muted);f
     <div class="card"><h3>Billing when the computer is off</h3><p>A bill closed on the phone while the shop computer was off must still charge the right time. I apply queued commands at the moment they happened, check the phone's clock against the server's, and reject any total that doesn't match.</p></div>
     <div class="card"><h3>Same price on phone and computer</h3><p>The phone predicts a running bill using the same minute-rounding as the computer. I checked it against the desktop formula at 300 random times to confirm the two agree.</p></div>
     <div class="card"><h3>Time-limit alerts nobody can miss</h3><p>After a customer stayed an hour past a limit, I added persistent red bars and notifications that stay until acknowledged, because the café is too loud to rely on sound.</p></div>
+    <div class="card"><h3>Subscriptions that work offline</h3><p>I added a monthly subscription lock to Star Gate. Keys are digitally signed (Ed25519), so a shop cannot forge or edit them, and the app checks them on the computer with no internet. It warns 7 days before the end, locks after a short grace period, keeps the data safe, and still lets the shop export it.</p></div>
     <div class="card"><h3>A QR generator from scratch</h3><p>Package installs were blocked in my environment, so I wrote a QR encoder and verified every code by decoding it with an independent detector.</p></div>
     <div class="card"><h3>Safe public endpoints</h3><p>Customer pages call only specific database functions. They validate every item against the shop's own menu, limit requests per device, and refuse when the shop computer is not online.</p></div>
     <div class="card"><h3>Listening to real use</h3><p>Features like "show the nearest booking", "money that isn't café income" and editing bookings came from watching how staff actually worked, not from a spec.</p></div>
